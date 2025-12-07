@@ -1,0 +1,17 @@
+{
+"standard_user": {
+"username": "standard_user",
+"password": "secret_sauce",
+"expected_result": true
+},
+"locked_out_user": {
+"username": "locked_out_user",
+"password": "secret_sauce",
+"expected_result": false
+},
+"invalid_user": {
+"username": "usuario_invalido",
+"password": "password_incorrecta",
+"expected_result": false
+}
+}
